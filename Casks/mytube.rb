@@ -27,7 +27,7 @@ cask "mytube" do
     "~/Library/Saved Application State/app.mytube.desktop.savedState",
   ]
 
-  caveat <<~EOS
+  caveats <<~EOS
     MyTube is not signed with an Apple Developer ID, so macOS would block a
     copy downloaded in a browser. Homebrew installs it without the quarantine
     attribute, so it opens normally.
